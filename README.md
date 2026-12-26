@@ -40,7 +40,6 @@ Close the game, then delete `Mods\SideLaser.dll` and the `Mods\SideLaser` folder
 
 ## Compatibility
 
-- Loads together with [Less Useless Flashlight (unofficial rebuild)](https://github.com/zaldivar108/sotf-less-useless-flashlight), which changes the pistol's flashlight.
 - Do not combine it with another mod that moves weapon attachments.
 - Loads in the same game as the other mods by [zaldivar108](https://github.com/zaldivar108?tab=repositories&q=sotf-).
 - RedLoader mods only. BepInEx versions of this mod do not exist.
