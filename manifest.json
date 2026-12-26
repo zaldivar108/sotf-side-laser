@@ -1,0 +1,10 @@
+{
+  "id": "SideLaser",
+  "name": "Side Laser",
+  "author": "zaldivar108",
+  "version": "1.0.0",
+  "description": "Moves the pistol's laser sight to the side of the gun so it no longer blocks the sights. The red dot still lands where the bullet goes.",
+  "loaderVersion": "0.8.6",
+  "platform": "Client",
+  "type": "Mod"
+}
